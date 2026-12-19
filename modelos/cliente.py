@@ -7,4 +7,4 @@ class Cliente:
 
     def __str__(self) -> str:
         contacto = self.telefono if self.telefono else "Sin teléfono"
-        return f"Cliente: {self.nombre} (ID: {self.cedula}) | {contacto}" 
+        return f"Cliente: {self.nombre} (ID: {self.cedula}) | {contacto}"
