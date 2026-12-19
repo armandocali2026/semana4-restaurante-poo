@@ -1,6 +1,6 @@
 # Punto de entrada del sistema "Sabores de la Sierra"
-from modelos.producto import Producto
 from modelos.cliente import Cliente
+from modelos.producto import Producto
 from servicios.restaurante import Restaurante
 
 
@@ -9,8 +9,8 @@ def main() -> None:
     restaurante = Restaurante("Sabores de la Sierra")
 
     # Crear y registrar productos en el menú
-    plato_principal = Producto("P01", "Fritada", "Plato fuerte", 5.50, True)
-    bebida = Producto("B01", "Jugo de taxo", "Bebida", 1.75, True)
+    plato_principal = Producto("P01", "Fritada", 5.50, True)
+    bebida = Producto("B01", "Jugo de taxo", 1.75, True)
     restaurante.registrar_producto(plato_principal)
     restaurante.registrar_producto(bebida)
 
